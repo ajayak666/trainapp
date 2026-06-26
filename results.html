@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Available Trains</title>
+    <link rel="stylesheet" href="style.css">
+     <link rel="stylesheet"
+     href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <nav class="navbar">
+    <span class="logo">
+        Train Ticket Booking
+         <i class="fas fa-train"></i>
+    </span>
+</nav>
+
+<div class="container">
+    <h1>Available Trains</h1>
+
+    <table>
+        <tr>
+            <th>Train Name</th>
+            <th>Departure</th>
+            <th>Arrival</th>
+            <th>Seats</th>
+            <th>Action</th>
+        </tr>
+
+        <tr>
+            <td>Kerala Express</td>
+            <td>08:00 AM</td>
+            <td>10:00 AM</td>
+            <td>50</td>
+            <td>
+                <button onclick="bookTrain('Kerala Express','08:00 AM','10:00 AM')">Book</button>
+            </td>
+        </tr>
+
+          
+
+        <tr>
+            <td>Sabari Express</td>
+            <td>10:00 AM</td>
+            <td>12:00 AM</td>
+            <td>50</td>
+            <td>
+                <button onclick="bookTrain('Sabari Express','10:00 AM','12:00 PM')">Book</button>
+            </td>
+        </tr>
+
+        <tr>
+            <td>ParasExpresssu-ram </td>
+            <td>10:35 AM</td>
+            <td>2:00 pm</td>
+            <td>50</td>
+            <td>
+                <button onclick="bookTrain('ParasExpresssu-ram','10:35 AM','2:00 PM')">Book</button>
+            </td>
+        </tr>
+
+        <tr>
+            <td>Alappuzha Express</td>
+            <td>11:00 AM</td>
+            <td>3:00 pm</td>
+            <td>50</td>
+            <td>
+                <button onclick="bookTrain('Alappuzha Express','11:00 AM','3:00 pm')">Book</button>
+            </td>
+        </tr>
+
+        <tr>
+            <td>Coimbatore Express</td>
+            <td>11.15:00 AM</td>
+            <td>03:00 pm</td>
+            <td>50</td>
+            <td>
+                <button onclick="bookTrain('Coimbatore Express','11:15 AM','3:00 pm')">Book</button>
+            </td>
+        </tr>
+
+        <tr>
+            <td> Mangala SF Express</td>
+            <td>1:00 AM</td>
+            <td>4:00 pm</td>
+            <td>50</td>
+            <td>
+                <button onclick="bookTrain('Mangala SF Express','1:00 AM','4:00 pm')">Book</button>
+            </td>
+        </tr>
+    </table>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

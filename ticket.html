@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Ticket</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+ 
+    <nav class="navbar">
+    <span class="logo">
+        Train Ticket Booking
+         <i class="fas fa-train"></i>
+    </span>
+</nav>
+<div class="ticket">
+
+    <div class="ticket-top">
+        <i class="fas fa-train train-icon"></i>
+
+        <h2>KERALA RAILWAYS</h2>
+
+        <p>Journey With Comfort</p>
+    </div>
+
+    <div class="ticket-id">
+        <span>Ticket ID</span>
+        <h1 id="ticketId"></h1>
+
+        <div class="status">
+            <i class="fas fa-check-circle"></i>
+            CONFIRMED
+        </div>
+    </div>
+
+    <div class="route-box">
+
+        <div class="station">
+            <i class="fas fa-map-marker-alt"></i>
+            <h3 id="from"></h3>
+            <p>Source</p>
+        </div>
+
+        <div class="route-line">
+            <i class="fas fa-train"></i>
+        </div>
+
+        <div class="station">
+            <i class="fas fa-map-marker-alt"></i>
+            <h3 id="to"></h3>
+            <p>Destination</p>
+        </div>
+
+    </div>
+
+    <div class="details">
+<div class="row">
+    <i class="fas fa-user"></i>
+    <span>Passenger</span>
+    <b id="passenger"></b>
+</div>
+
+        <div class="row">
+            <i class="fas fa-subway"></i>
+            <span>Train</span>
+            <b id="train"></b>
+        </div>
+
+        <div class="row">
+            <i class="fas fa-calendar"></i>
+            <span>Date</span>
+            <b id="date"></b>
+        </div>
+
+        <div class="row">
+            <i class="fas fa-chair"></i>
+            <span>Coach</span>
+            <b id="coach"></b>
+        </div>
+
+        <div class="row">
+            <i class="fas fa-ticket-alt"></i>
+            <span>Seat</span>
+            <b id="seat"></b>
+        </div>
+
+    </div>
+
+    <div class="separator"></div>
+
+    <div class="bottom">
+        <i class="fas fa-qrcode qr-icon"></i>
+
+        <h3>Happy Journey!</h3>
+
+        <p>Thank you for choosing Kerala Railways.</p>
+    </div>
+
+</div>
+<script src="script.js"></script>
+</body>
+</html>
